@@ -2,7 +2,7 @@ package tests;
 
 import org.testng.annotations.Test;
 import pages.*;
-import proiect.SharedData;
+import methods.SharedData;
 
 public class OpenAccountTest extends SharedData {
     @Test

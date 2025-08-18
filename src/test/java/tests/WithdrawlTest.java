@@ -5,11 +5,9 @@ import pages.CustomerLoginPage;
 import pages.DepositPage;
 import pages.HomePage;
 import pages.WithdrawlPage;
-import proiect.SharedData;
+import methods.SharedData;
 
 public class WithdrawlTest extends SharedData {
-    public WithdrawlTest() {
-    }
 
     @Test
     public void withdrawlPage() {

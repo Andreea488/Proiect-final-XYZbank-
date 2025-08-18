@@ -4,11 +4,9 @@ import org.testng.annotations.Test;
 import pages.CustomerLoginPage;
 import pages.HomePage;
 import pages.TransactionsPage;
-import proiect.SharedData;
+import methods.SharedData;
 
 public class TransactionsTest extends SharedData {
-    public TransactionsTest() {
-    }
 
     @Test
     public void transactionsPage() {

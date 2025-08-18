@@ -1,4 +1,4 @@
-package proiect;
+package methods;
 
 import loggerUtility.LoggerUtility;
 import org.openqa.selenium.WebDriver;

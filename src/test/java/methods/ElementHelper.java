@@ -1,4 +1,4 @@
-package proiect;
+package methods;
 
 import loggerUtility.LoggerUtility;
 import org.openqa.selenium.*;
@@ -78,18 +78,26 @@ public class ElementHelper {
     }
 
     private String describeElement(WebElement element) {
-        try {
-            String text = element.getText().trim();
-            String name = element.getAttribute("name");
-            String id = element.getAttribute("id");
-
-            if (!text.isEmpty()) return "element with text '" + text + "'";
-            if (name != null && !name.isEmpty()) return "element with name '" + name + "'";
-            if (id != null && !id.isEmpty()) return "element with id '" + id + "'";
-            return "an unidentified element";
-        } catch (Exception e) {
-            return "an unidentified element (exception while describing)";
+        if (element == null) {
+            return "an unidentified element (null)";
         }
+
+        String text = element.getText();
+        if (text != null && !text.trim().isEmpty()) {
+            return "element with text '" + text.trim() + "'";
+        }
+
+        String name = element.getAttribute("name");
+        if (name != null && !name.isEmpty()) {
+            return "element with name '" + name + "'";
+        }
+
+        String id = element.getAttribute("id");
+        if (id != null && !id.isEmpty()) {
+            return "element with id '" + id + "'";
+        }
+
+        return "an unidentified element";
     }
 }
 

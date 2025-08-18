@@ -2,12 +2,9 @@ package tests;
 
 import org.testng.annotations.Test;
 import pages.*;
-import proiect.SharedData;
+import methods.SharedData;
 
 public class DepositTest extends SharedData {
-
-    public DepositTest() {
-    }
 
     @Test
     public void depositPage() {

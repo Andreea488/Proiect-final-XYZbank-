@@ -3,7 +3,7 @@ package tests;
 import org.testng.annotations.Test;
 import pages.BankManagerLoginPage;
 import pages.HomePage;
-import proiect.SharedData;
+import methods.SharedData;
 
 public class BankManagerLoginTest extends SharedData {
 
